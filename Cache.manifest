@@ -1,0 +1,17 @@
+CACHE MANIFEST
+# v2 - hiep44/1405
+
+CACHE:
+index.html
+bin/goldhen.bin
+fonts/f1405.ttf
+js/core.js
+js/exlpo.js
+js/int64.js
+js/jb.js
+js/mem.js
+js/ps4_offsets.js
+js/rpc_worker_1405.js
+
+NETWORK:
+*
